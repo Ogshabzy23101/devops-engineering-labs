@@ -1,0 +1,16 @@
+# AWS credentials and SSH keys
+*.pem
+*.key
+.env
+.env.*
+
+# Terraform state and local files
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.tfvars.json
+crash.log
+
+# macOS
+.DS_Store
