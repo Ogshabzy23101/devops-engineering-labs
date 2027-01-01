@@ -4,8 +4,7 @@ set -e
 id ubuntu
 # create person user "engineer01"
 sudo adduser engineer01
-# add dami to the developer group
-sudo usermod -aG developers
+
 #change directory to /home
 cd ..
 # configyre ssh key for engineer01
